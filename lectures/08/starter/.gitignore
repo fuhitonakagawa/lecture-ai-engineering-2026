@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+
+# 秘密情報はコミットしない（APIキーは Codespaces secret で渡す）
+.env
+.env.*
+
+# 個人の学習ログ（第3回の宿題で作成）は共有しない
+learning_log/
+
+# macOS
+.DS_Store
+
+# 第5回: 資料から再生成する検索DB
+.cache/rag/
+
+# 第8回: MLflow の記録（app/gate.py は .cache/mlflow/ に書く。オプションなしで mlflow server を起動したときの置き場所も除く）
+.cache/mlflow/
+mlflow.db
+mlruns/
+mlartifacts/

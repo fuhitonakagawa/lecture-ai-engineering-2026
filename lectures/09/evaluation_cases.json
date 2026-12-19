@@ -1,0 +1,72 @@
+[
+  {
+    "id": "Q01",
+    "kind": "手順",
+    "question": "第1回の演習では、課題作業用のブランチを作るためにどのGitコマンドを実行しますか？",
+    "expected": "git switch -c lec01（同等のコマンドなら明記と正しいブランチ名が必要）",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/01/problem.md"
+  },
+  {
+    "id": "Q02",
+    "kind": "条件",
+    "question": "第2回では、4bitのまま学習するQLoRAは宿題の対象ですか？その理由は何ですか？",
+    "expected": "対象外。講座のT4環境でその学習の動作を確認していない。4bitで読み込むだけの観察とは別。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/02/problem.md"
+  },
+  {
+    "id": "Q03",
+    "kind": "手順",
+    "question": "第3回の学習支援エージェントでツール呼び出しを表示するには、app.agentを起動するときにどんなオプションを付けますか？",
+    "expected": "--trace。例は uv run python -m app.agent --trace に質問を渡す。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/03/problem.md"
+  },
+  {
+    "id": "Q04",
+    "kind": "条件",
+    "question": "第3回で作るmake_quizに、第2回の確認問題を頼んだときに渡す引数は何で、ツールは何を返しますか？",
+    "expected": "lecture=2。第2回の用語を使った問題と答え。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/03/problem.md"
+  },
+  {
+    "id": "Q05",
+    "kind": "判定条件",
+    "question": "第4回の評価でLLMがunsureと判定した項目は、一致率の分母に入りますか？その項目はどう扱いますか？",
+    "expected": "分母に入れない。自動判定から外して人が確認する。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/04/problem.md"
+  },
+  {
+    "id": "Q06",
+    "kind": "比較",
+    "question": "第5回の教材検索では、TreeとGraphはそれぞれ何を手掛かりにページ候補を選びますか？",
+    "expected": "Treeは目次をたどる。Graphはベクトル検索で入口を見つけ、周辺へ候補を広げる。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/05/problem.md"
+  },
+  {
+    "id": "Q07",
+    "kind": "数値",
+    "question": "第5回の演習で、ベクトル検索・Tree・Graphと、全文投入が対象とするページ数はそれぞれ何ページですか？",
+    "expected": "ベクトル検索・Tree・Graphは第1〜3回本講義の214ページ。全文投入は9資料438ページ。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/05/problem.md"
+  },
+  {
+    "id": "Q08",
+    "kind": "条件",
+    "question": "第7回でTerraform planに想定外のリソース削除や置き換えが表示されたとき、何をすべきですか？",
+    "expected": "適用せず止め、変更内容と対象リソースを確認。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/07/problem.md"
+  },
+  {
+    "id": "Q09",
+    "kind": "固有名詞",
+    "question": "第7回のAWS演習ではチャット回答を生成するサービスとモデルは何ですか？",
+    "expected": "Amazon BedrockのAmazon Nova Lite。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/07/problem.md"
+  },
+  {
+    "id": "Q10",
+    "kind": "比較",
+    "question": "第8回の品質ゲートの段階0と段階1では、それぞれ何を確認し、実LLMを呼ぶのはどちらですか？",
+    "expected": "段階0は実LLMなしのテスト、段階1は実LLMで退行ケースに回答を生成し、ルール判定。",
+    "source": "https://github.com/matsuolab/lecture-ai-engineering-2026/blob/main/lectures/08/problem.md"
+  }
+]

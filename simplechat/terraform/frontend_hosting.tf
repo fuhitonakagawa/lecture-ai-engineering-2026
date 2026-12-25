@@ -10,6 +10,15 @@ resource "aws_s3_bucket" "website" {
   force_destroy = true
 }
 
+# バケットのバージョニングを有効化（オブジェクトの誤削除・上書きに対する保護）
+resource "aws_s3_bucket_versioning" "website" {
+  bucket = aws_s3_bucket.website.id
+
+  versioning_configuration {
+    status = "Enabled"
+  }
+}
+
 # バケットを直接公開しない（CloudFront 経由でのみ読ませる）
 resource "aws_s3_bucket_public_access_block" "website" {
   bucket = aws_s3_bucket.website.id

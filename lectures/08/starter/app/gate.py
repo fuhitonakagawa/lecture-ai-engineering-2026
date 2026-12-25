@@ -18,6 +18,7 @@ import argparse
 import hashlib
 import json
 import re
+import shutil
 import statistics
 import subprocess
 import sys
@@ -89,10 +90,13 @@ def start_recording():
 # ---------------------------------------------------------------- 版と指紋
 def git_info() -> tuple[str, bool]:
     """今のコミットと、コミットしていない変更があるか。"""
+    git = shutil.which("git")
+    if git is None:
+        return "不明", False
     try:
-        commit = subprocess.run(["git", "rev-parse", "--short", "HEAD"], cwd=ROOT,
+        commit = subprocess.run([git, "rev-parse", "--short", "HEAD"], cwd=ROOT,
                                 capture_output=True, text=True, check=True).stdout.strip()
-        status = subprocess.run(["git", "status", "--porcelain", "--untracked-files=no"], cwd=ROOT,
+        status = subprocess.run([git, "status", "--porcelain", "--untracked-files=no"], cwd=ROOT,
                                 capture_output=True, text=True, check=True).stdout.strip()
         return commit, bool(status)
     except (OSError, subprocess.CalledProcessError):
